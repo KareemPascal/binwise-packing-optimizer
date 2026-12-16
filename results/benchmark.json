@@ -1,0 +1,217 @@
+{
+  "instances_per_class": 10,
+  "exact_time_limit_s": 10.0,
+  "classes": [
+    {
+      "class": "uniform",
+      "items": 30,
+      "exact_proven_optimal": "10/10",
+      "exact": {
+        "mean_extra_bins": 0.2,
+        "at_lower_bound": 8,
+        "mean_seconds": 0.001
+      },
+      "original GA": {
+        "mean_extra_bins": 0.6,
+        "at_lower_bound": 4
+      },
+      "FFD": {
+        "mean_extra_bins": 0.5,
+        "at_lower_bound": 5,
+        "mean_seconds": 0.0
+      },
+      "BFD": {
+        "mean_extra_bins": 0.5,
+        "at_lower_bound": 5,
+        "mean_seconds": 0.0001
+      },
+      "grouping GA": {
+        "mean_extra_bins": 0.2,
+        "at_lower_bound": 8,
+        "mean_seconds": 0.3484
+      }
+    },
+    {
+      "class": "uniform",
+      "items": 60,
+      "exact_proven_optimal": "10/10",
+      "exact": {
+        "mean_extra_bins": 0,
+        "at_lower_bound": 10,
+        "mean_seconds": 0.0121
+      },
+      "original GA": {
+        "mean_extra_bins": 1,
+        "at_lower_bound": 0
+      },
+      "FFD": {
+        "mean_extra_bins": 0.6,
+        "at_lower_bound": 4,
+        "mean_seconds": 0.0001
+      },
+      "BFD": {
+        "mean_extra_bins": 0.6,
+        "at_lower_bound": 4,
+        "mean_seconds": 0.0001
+      },
+      "grouping GA": {
+        "mean_extra_bins": 0.1,
+        "at_lower_bound": 9,
+        "mean_seconds": 0.3648
+      }
+    },
+    {
+      "class": "uniform",
+      "items": 120,
+      "exact_proven_optimal": "9/10",
+      "exact": {
+        "mean_extra_bins": 0.1,
+        "at_lower_bound": 9,
+        "mean_seconds": 1.0037
+      },
+      "original GA": {
+        "mean_extra_bins": 2.2,
+        "at_lower_bound": 0
+      },
+      "FFD": {
+        "mean_extra_bins": 1,
+        "at_lower_bound": 0,
+        "mean_seconds": 0.0003
+      },
+      "BFD": {
+        "mean_extra_bins": 1,
+        "at_lower_bound": 0,
+        "mean_seconds": 0.0004
+      },
+      "grouping GA": {
+        "mean_extra_bins": 0,
+        "at_lower_bound": 10,
+        "mean_seconds": 0.2607
+      }
+    },
+    {
+      "class": "triplets",
+      "items": 30,
+      "exact_proven_optimal": "10/10",
+      "exact": {
+        "mean_extra_bins": 0,
+        "at_lower_bound": 10,
+        "mean_seconds": 0.0009
+      },
+      "original GA": {
+        "mean_extra_bins": 1,
+        "at_lower_bound": 0
+      },
+      "FFD": {
+        "mean_extra_bins": 2,
+        "at_lower_bound": 0,
+        "mean_seconds": 0.0
+      },
+      "BFD": {
+        "mean_extra_bins": 2,
+        "at_lower_bound": 0,
+        "mean_seconds": 0.0
+      },
+      "grouping GA": {
+        "mean_extra_bins": 0.3,
+        "at_lower_bound": 7,
+        "mean_seconds": 0.5744
+      }
+    },
+    {
+      "class": "triplets",
+      "items": 60,
+      "exact_proven_optimal": "10/10",
+      "exact": {
+        "mean_extra_bins": 0,
+        "at_lower_bound": 10,
+        "mean_seconds": 1.0195
+      },
+      "original GA": {
+        "mean_extra_bins": 2,
+        "at_lower_bound": 0
+      },
+      "FFD": {
+        "mean_extra_bins": 4,
+        "at_lower_bound": 0,
+        "mean_seconds": 0.0001
+      },
+      "BFD": {
+        "mean_extra_bins": 4,
+        "at_lower_bound": 0,
+        "mean_seconds": 0.0001
+      },
+      "grouping GA": {
+        "mean_extra_bins": 1,
+        "at_lower_bound": 0,
+        "mean_seconds": 3.2553
+      }
+    },
+    {
+      "class": "triplets",
+      "items": 120,
+      "exact_proven_optimal": "1/10",
+      "exact": {
+        "mean_extra_bins": 6.3,
+        "at_lower_bound": 1,
+        "mean_seconds": 9.233
+      },
+      "original GA": {
+        "mean_extra_bins": 3.9,
+        "at_lower_bound": 0
+      },
+      "FFD": {
+        "mean_extra_bins": 7,
+        "at_lower_bound": 0,
+        "mean_seconds": 0.0003
+      },
+      "BFD": {
+        "mean_extra_bins": 7,
+        "at_lower_bound": 0,
+        "mean_seconds": 0.0003
+      },
+      "grouping GA": {
+        "mean_extra_bins": 1,
+        "at_lower_bound": 0,
+        "mean_seconds": 9.1174
+      }
+    }
+  ],
+  "backtracking_scaling": [
+    {
+      "items": 8,
+      "original_seconds": 0.0019,
+      "original_finished": true,
+      "exact_seconds": 8e-05,
+      "nodes": 0
+    },
+    {
+      "items": 10,
+      "original_seconds": 0.0018,
+      "original_finished": true,
+      "exact_seconds": 7e-05,
+      "nodes": 0
+    },
+    {
+      "items": 12,
+      "original_seconds": 0.0577,
+      "original_finished": true,
+      "exact_seconds": 0.00013,
+      "nodes": 0
+    },
+    {
+      "items": 14,
+      "original_seconds": 1.2665,
+      "original_finished": true,
+      "exact_seconds": 0.00016,
+      "nodes": 0
+    },
+    {
+      "items": 16,
+      "original_seconds": 60.0005,
+      "original_finished": false,
+      "exact_seconds": 0.00018,
+      "nodes": 0
+    }
+  ]
+}
